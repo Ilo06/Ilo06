@@ -1,12 +1,12 @@
 {
   "user": "Ilo06",
-  "generatedAt": "2026-12-13T17:41:45.685Z",
+  "generatedAt": "2026-12-14T19:13:45.657Z",
   "range": {
-    "from": "2025-12-07T17:41:45.060Z",
-    "to": "2026-12-13T17:41:45.060Z",
+    "from": "2025-12-08T19:13:45.028Z",
+    "to": "2026-12-14T19:13:45.028Z",
     "label": "in the last year"
   },
-  "totalContributions": 1027,
+  "totalContributions": 1025,
   "weeks": 53,
   "demo": false
 }
