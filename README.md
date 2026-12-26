@@ -130,7 +130,7 @@ Python · JavaScript · HTML · CSS · Bash · PowerShell · Maven · Gradle · 
 
 **React · TypeScript · Vite · Web MIDI · Web Audio · VexFlow · Dexie · Capacitor**
 
-Piano sight-reading trainer that listens to a real MIDI keyboard, with leveled drills, progress statistics, and recording with falling-note replay. Runs in the browser and as an Android app.
+Piano sight-reading trainer for real MIDI keyboards, with an engine that adapts in real time to your progress, statistics, and falling-note replay. Runs in the browser and on Android.
 
 </td>
 
