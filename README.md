@@ -124,71 +124,77 @@ Python · JavaScript · HTML · CSS · Bash · PowerShell · Maven · Gradle · 
 <tr>
 <td width="50%" valign="top">
 
+<img src="https://raw.githubusercontent.com/Ilo06/Ilo06/main/assets/solfa.png" width="100%" alt="Solfa screenshot">
+
+### `01` · Solfa
+
+**React · TypeScript · Vite · Web MIDI · Web Audio · VexFlow · Dexie · Capacitor**
+
+Piano sight-reading trainer that listens to a real MIDI keyboard, with leveled drills, progress statistics, and recording with falling-note replay. Runs in the browser and as an Android app.
+
+</td>
+
+<td width="50%" valign="top">
+
 <img src="https://raw.githubusercontent.com/Ilo06/Ilo06/main/assets/klaody.png" width="100%" alt="Klaody screenshot">
 
-### `01` · Klaody
+### `02` · Klaody
 
 **React · Vite · TypeScript · React Query · Express · Prisma · PostgreSQL · pgvector · CLIP**
 
 File storage platform with sharing, a trash bin, and image sementic search powered by CLIP and pgvector. Self-hosted behind nginx with HTTPS with CI/CD pipeline.
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
 <img src="https://raw.githubusercontent.com/Ilo06/Ilo06/main/assets/event.png" width="100%" alt="EventSync screenshot">
 
-### `02` · EventSync
+### `03` · EventSync
 
 **Spring Boot · Next.js · TypeScript · PostgreSQL · WebSocket/STOMP · JWT**
 
 Full-stack tech event platform with real-time Q&A with websocket, live agendas, JWT authentication, and session tracking.
 
 </td>
-</tr>
 
-<tr>
 <td width="50%" valign="top">
 
 <img src="https://raw.githubusercontent.com/Ilo06/Ilo06/main/assets/geo.png" width="100%" alt="GeoNumerique screenshot">
 
-### `03` · GeoNumerique
+### `04` · GeoNumerique
 
 **Python · Depth Anything V2 · PyTorch · QGIS**
 
 Computer vision project transforming monocular images into 3D house and area representations using depth estimation by deep learning.
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
 <img src="https://raw.githubusercontent.com/Ilo06/Ilo06/main/assets/pft.png" width="100%" alt="Personal Finance Tracker screenshot">
 
-### `04` · Personal Finance Tracker
+### `05` · Personal Finance Tracker
 
 **React · TypeScript · Node.js · Express · PostgreSQL**
 
 Full-stack finance tracker for managing income, expenses, budgets, and financial activity including AI integration for financial advice.
 
 </td>
-</tr>
 
-<tr>
 <td width="50%" valign="top">
 
 <img src="https://raw.githubusercontent.com/Ilo06/Ilo06/main/assets/tsun.png" width="100%" alt="Tsundere AI screenshot">
 
-### `05` · Tsundere AI
+### `06` · Tsundere AI
 
 **React · TypeScript · Node.js · LM Studio · Gemini · Llama.cpp**
 
 Anime-inspired AI chat application focused on expressive UI, interaction design, and conversational experiences, fully offline.
-
-</td>
-
-<td width="50%" valign="top">
-
-<!-- Emplacement libre (projet 06) -- maybe hibike -->
 
 </td>
 </tr>
